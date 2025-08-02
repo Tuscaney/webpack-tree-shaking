@@ -1,0 +1,20 @@
+{
+  "name": "webpack-tree-shaking",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Tuscaney/webpack-tree-shaking.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Tuscaney/webpack-tree-shaking/issues"
+  },
+  "homepage": "https://github.com/Tuscaney/webpack-tree-shaking#readme",
+  "description": ""
+}
